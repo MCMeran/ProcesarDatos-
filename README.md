@@ -80,7 +80,7 @@ interfaz y el procesamiento.
 
 ## Autor
 
-- **Nombre:** TU NOMBRE Y APELLIDO
-- **Matrícula:** TU MATRÍCULA
-- **Asignatura:** NOMBRE DE LA MATERIA
-- **Fecha:** Diciembre 2026
+- **Nombre:** Miguelangel Cruz
+- **Matrícula:** 2025-1114
+- **Asignatura:** Programaciòn I
+- **Fecha:** 3 Diciembre 2026
